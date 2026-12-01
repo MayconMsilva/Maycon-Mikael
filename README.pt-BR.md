@@ -29,10 +29,10 @@ Desenvolvedor back-end júnior de Osasco, SP, focado em construir APIs confiáve
 
 | Projeto | O que faz |
 |---|---|
-| [**Delivery Beta**](https://github.com/MayconMsilva/NOME-DO-REPO) | Arquitetura de microsserviços com Docker, autenticação JWT e mensageria (Kafka/RabbitMQ). |
-| [**Agendador de Serviços**](https://github.com/MayconMsilva/NOME-DO-REPO) | Sistema de agendamento multi-tenant (barbearia, salão, clínica) com Spring Boot + Angular. |
-| [**FinTrack API**](https://github.com/MayconMsilva/NOME-DO-REPO) | API REST de gestão financeira com Spring Boot. |
-| [**Gerenciador de OS**](https://github.com/MayconMsilva/NOME-DO-REPO) | Gerenciador de ordens de serviço de manutenção em Java, com Docker. |
+| [**Delivery Beta**](https://github.com/MayconMsilva/delivery-microservico) | Arquitetura de microsserviços com Docker, autenticação JWT e mensageria (Kafka/RabbitMQ). |
+| [**Agendador de Serviços**](https://github.com/MayconMsilva/sistema-agendamento) | Sistema de agendamento multi-tenant (barbearia, salão, clínica) com Spring Boot + Angular. |
+| [**FinTrack API**](https://github.com/MayconMsilva/FintrackApi) | API REST de gestão financeira com Spring Boot. |
+| [**Gerenciador de OS**](https://github.com/MayconMsilva/os-manager) | Gerenciador de ordens de serviço de manutenção em Java, com Docker. |
 
 ## 📫 Onde me encontrar
 
