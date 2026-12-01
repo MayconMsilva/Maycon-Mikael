@@ -28,10 +28,10 @@ Junior backend developer from Osasco, SP (Brazil), focused on building reliable 
 
 | Project | What it does |
 |---|---|
-| [**Delivery Beta**](https://github.com/MayconMsilva/NOME-DO-REPO) | Microservices architecture with Docker, JWT auth and messaging (Kafka/RabbitMQ). |
-| [**Agendador de Serviços**](https://github.com/MayconMsilva/NOME-DO-REPO) | Multi-tenant scheduling system (barbershops, salons, clinics) with Spring Boot + Angular. |
-| [**FinTrack API**](https://github.com/MayconMsilva/NOME-DO-REPO) | Financial management REST API built with Spring Boot. |
-| [**Gerenciador de OS**](https://github.com/MayconMsilva/NOME-DO-REPO) | Maintenance service-order manager in Java, containerized with Docker. |
+| [**Delivery Beta**](https://github.com/MayconMsilva/delivery-microservico) | Microservices architecture with Docker, JWT auth and messaging (Kafka/RabbitMQ). |
+| [**Agendador de Serviços**](https://github.com/MayconMsilva/sistema-agendamento) | Multi-tenant scheduling system (barbershops, salons, clinics) with Spring Boot + Angular. |
+| [**FinTrack API**](https://github.com/MayconMsilva/FintrackApi) | Financial management REST API built with Spring Boot. |
+| [**Gerenciador de OS**](https://github.com/MayconMsilva/os-manager) | Maintenance service-order manager in Java, containerized with Docker. |
 
 ## 📫 Find me
 
