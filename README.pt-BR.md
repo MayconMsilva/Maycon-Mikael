@@ -6,8 +6,8 @@
 </picture>
 **Desenvolvedor Backend · Engenharia de Software**
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se_comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/maycon-mikael-a13311376)
-[![E-mail](https://img.shields.io/badge/E--mail-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL@exemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se_comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayconmsilva/)
+[![E-mail](https://img.shields.io/badge/E--mail-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayconmsilva02@gmail.com)
  
 [🇺🇸 English](README.md)
  
