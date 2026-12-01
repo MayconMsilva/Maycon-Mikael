@@ -1,41 +1,38 @@
-# Olá! Sou Maycon Mikael da Silva
+<div align="center">
 
-<div>
-  <a href = "mailto:mayconmsilva01@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-    <a href="https://www.linkedin.com/in/maycon-mikael-a13311376/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=140&section=header&text=Maycon%20Silva&fontColor=ffffff&fontSize=40" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,100:60a5fa&height=140&section=header&text=Maycon%20Silva&fontColor=0f172a&fontSize=40" />
+  <img alt="Maycon Silva banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,100:60a5fa&height=140&section=header&text=Maycon%20Silva&fontColor=0f172a&fontSize=40" />
+</picture>
 
+**Backend Developer · Software Engineering**
 
-![Maycon GitHub stats](https://github-readme-stats.vercel.app/api?username=MayconMsilva&show_icons=true&theme=dracula)
-
-
-
-- 🎒 Sou formado em Análise e Desenvolvimento de Sistemas
-- 🎒 Linguagens mais utilizadas é Python(Django, FastAPI)
-
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Maycon-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Maycon-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg">
-  <img align="center" alt="Maycon-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg">
-
-  
-</div>
-
-## 
-
-- 🎒 Conhecimento também em HTML, CSS e Javascript
-<div style="display: inline_block"><br>
-  <img align="center" alt="Maycon-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Maycon-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Maycon-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
+[🇧🇷 Português](README.pt-BR.md)
 
 </div>
 
-##
-- 🎒 Contate-me no email: mayconmsilva01@gmail.com
-    
+## 👋 About me
 
+Junior backend developer from Osasco, SP (Brazil), focused on building reliable APIs and distributed systems with Java and Spring Boot. I also come from an electro-electronic maintenance background, which shaped how I think about systems: they need to be diagnosable and fail gracefully.
 
+## 🛠️ Tools
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
 
+## 🚀 Featured projects
+
+| Project | What it does |
+|---|---|
+| [**Delivery Beta**](https://github.com/MayconMsilva/NOME-DO-REPO) | Microservices architecture with Docker, JWT auth and messaging (Kafka/RabbitMQ). |
+| [**Agendador de Serviços**](https://github.com/MayconMsilva/NOME-DO-REPO) | Multi-tenant scheduling system (barbershops, salons, clinics) with Spring Boot + Angular. |
+| [**FinTrack API**](https://github.com/MayconMsilva/NOME-DO-REPO) | Financial management REST API built with Spring Boot. |
+| [**Gerenciador de OS**](https://github.com/MayconMsilva/NOME-DO-REPO) | Maintenance service-order manager in Java, containerized with Docker. |
+
+## 📫 Find me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/maycon-mikael-a13311376)
